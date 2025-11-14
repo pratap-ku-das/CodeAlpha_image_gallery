@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nova Gallery — Dark Glass</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">
+        <span class="brand-glow"></span>
+        <h1>Nova Gallery</h1>
+      </div>
+      <nav class="filters" aria-label="Image categories">
+        <button class="chip is-active" data-filter="all">All</button>
+        <button class="chip" data-filter="nature">Nature</button>
+        <button class="chip" data-filter="architecture">Architecture</button>
+        <button class="chip" data-filter="people">People</button>
+        <button class="chip" data-filter="abstract">Abstract</button>
+      </nav>
+    </header>
+
+    <main class="gallery" id="gallery" aria-live="polite">
+      <!-- Nature -->
+      <figure class="card" data-category="nature" tabindex="0">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1000&auto=format&fit=crop&q=80" alt="Misty mountain under starry sky" />
+        <figcaption>Misty Summit</figcaption>
+      </figure>
+      <figure class="card" data-category="nature" tabindex="0">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1000&auto=format&fit=crop&q=80" alt="Forest with sun rays" />
+        <figcaption>Emerald Forest</figcaption>
+      </figure>
+      <figure class="card" data-category="nature" tabindex="0">
+        <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=1000&auto=format&fit=crop&q=80" alt="Ocean cliff and waves at sunset" />
+        <figcaption>Cliffside Glow</figcaption>
+      </figure>
+      <figure class="card" data-category="nature" tabindex="0">
+        <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=1000&auto=format&fit=crop&q=80" alt="Desert dunes with long shadows" />
+        <figcaption>Dune Lines</figcaption>
+      </figure>
+
+      <!-- Architecture -->
+      <figure class="card" data-category="architecture" tabindex="0">
+        <img src="https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?w=1000&auto=format&fit=crop&q=80" alt="Curved modern building" />
+        <figcaption>Curves & Lines</figcaption>
+      </figure>
+      <figure class="card" data-category="architecture" tabindex="0">
+        <img src="https://images.unsplash.com/photo-1505843513577-22bb7d21e455?w=1000&auto=format&fit=crop&q=80" alt="City skyline at dusk" />
+        <figcaption>Dusk Skyline</figcaption>
+      </figure>
+      <figure class="card" data-category="architecture" tabindex="0">
+        <img src="https://images.unsplash.com/photo-1482192596544-9eb780fc7f66?w=1000&auto=format&fit=crop&q=80" alt="Minimal staircase with sharp shadows" />
+        <figcaption>Steps & Shadow</figcaption>
+      </figure>
+      <figure class="card" data-category="architecture" tabindex="0">
+        <img src="https://images.unsplash.com/photo-1461715569322-0862f351c9ee?w=1000&auto=format&fit=crop&q=80" alt="Glass facade with reflections" />
+        <figcaption>Reflections</figcaption>
+      </figure>
+
+      <!-- People -->
+      <figure class="card" data-category="people" tabindex="0">
+        <img src="https://images.unsplash.com/photo-1527980965255-d3b416303d12?w=1000&auto=format&fit=crop&q=80" alt="Portrait with neon lights" />
+        <figcaption>Neon Portrait</figcaption>
+      </figure>
+      <figure class="card" data-category="people" tabindex="0">
+        <img src="https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?w=1000&auto=format&fit=crop&q=80" alt="Skater mid-air trick" />
+        <figcaption>Airborne</figcaption>
+      </figure>
+      <figure class="card" data-category="people" tabindex="0">
+        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=1000&auto=format&fit=crop&q=80" alt="Woman with orange jacket in blue background" />
+        <figcaption>Color Block</figcaption>
+      </figure>
+      <figure class="card" data-category="people" tabindex="0">
+        <img src="https://images.unsplash.com/photo-1487412912498-0447578fcca8?w=1000&auto=format&fit=crop&q=80" alt="Street fashion portrait with shadows" />
+        <figcaption>Street Poise</figcaption>
+      </figure>
+
+      <!-- Abstract -->
+      <figure class="card" data-category="abstract" tabindex="0">
+        <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1000&auto=format&fit=crop&q=80" alt="Paint swirl macro" />
+        <figcaption>Chromatic Flow</figcaption>
+      </figure>
+      <figure class="card" data-category="abstract" tabindex="0">
+        <img src="https://images.unsplash.com/photo-1462332420958-a05d1e002413?w=1000&auto=format&fit=crop&q=80" alt="Geometric neon tunnel" />
+        <figcaption>Neon Tunnel</figcaption>
+      </figure>
+      <figure class="card" data-category="abstract" tabindex="0">
+        <img src="https://images.unsplash.com/photo-1508614988232-8f07b1f1c7a8?w=1000&auto=format&fit=crop&q=80" alt="Colorful smoke abstract" />
+        <figcaption>Prismatic Smoke</figcaption>
+      </figure>
+      <figure class="card" data-category="abstract" tabindex="0">
+        <img src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?w=1000&auto=format&fit=crop&q=80" alt="Neon shapes and bokeh lights" />
+        <figcaption>City Bokeh</figcaption>
+      </figure>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+      <button class="lightbox__close" aria-label="Close">
+        <span aria-hidden="true">&times</span>
+      </button>
+      <button class="lightbox__nav prev" aria-label="Previous image">‹</button>
+      <figure class="lightbox__stage">
+        <img id="lightbox-image" alt="" />
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+      <button class="lightbox__nav next" aria-label="Next image">›</button>
+    </div>
+
+    <footer class="site-footer">
+      <p>Made with ✦ for dark aesthetics.</p>
+    </footer>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>
+
+
